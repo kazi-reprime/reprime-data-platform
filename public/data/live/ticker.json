@@ -20,15 +20,15 @@
     "source": "FRED/BLS"
   },
   "bitcoin": {
-    "value": "$59,278",
+    "value": "$59,866",
     "source": "CoinGecko"
   },
   "ethereum": {
-    "value": "$1,646",
+    "value": "$1,656",
     "source": "CoinGecko"
   },
   "_meta": {
-    "cached_at": "2026-11-28T15:01:19.820834Z",
+    "cached_at": "2026-11-29T15:02:03.119692Z",
     "ttl_seconds": 3600
   }
 }
