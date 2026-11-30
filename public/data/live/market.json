@@ -18,20 +18,20 @@
   },
   "crypto": {
     "bitcoin": {
-      "price": "$59,866"
+      "price": "$58,551"
     },
     "ethereum": {
-      "price": "$1,656"
+      "price": "$1,638"
     }
   },
   "fx": {},
   "boi": {
-    "rate": 3.293,
-    "change": -1.229754049190162,
+    "rate": 3.315,
+    "change": 0.6680838141512299,
     "source": "Bank of Israel"
   },
   "_meta": {
-    "cached_at": "2026-11-29T15:02:03.119692Z",
+    "cached_at": "2026-11-30T18:20:56.744602Z",
     "ttl_seconds": 3600
   }
 }
