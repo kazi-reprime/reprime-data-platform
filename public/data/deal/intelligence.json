@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "cached_at": "2026-12-03T06:12:59.404905Z",
+    "cached_at": "2026-12-04T14:19:11.678428Z",
     "ttl_seconds": 3600
   },
   "fema_disasters": {
@@ -167,6 +167,11 @@
   "fed_register": {
     "documents": [
       {
+        "title": "Interior Priorities and Allocation System",
+        "date": "2026-12-04",
+        "type": "Rule"
+      },
+      {
         "title": "Streamlining and Improving Efficiencies in the RCRA Hazardous Waste Permitting Program; Notice of Virtual Public Meetings and Request for Information",
         "date": "2026-11-24",
         "type": "Notice"
@@ -185,11 +190,6 @@
         "title": "Modernizing the Commission's National Environmental Policy Act Rules",
         "date": "2026-11-17",
         "type": "Rule"
-      },
-      {
-        "title": "Notice of OFAC Sanctions Action",
-        "date": "2026-11-10",
-        "type": "Notice"
       }
     ],
     "source": "Federal Register"
@@ -391,7 +391,7 @@
     "source": "FDIC"
   },
   "earthquakes": {
-    "count": 11,
+    "count": 12,
     "source": "USGS"
   },
   "bls_cpi": {

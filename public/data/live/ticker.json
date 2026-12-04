@@ -1,12 +1,12 @@
 {
   "treasury_10y": {
-    "value": "5.06%",
-    "date": "2026-12-01",
+    "value": "5.07%",
+    "date": "2026-12-02",
     "source": "FRED"
   },
   "mortgage_30y": {
     "value": "7.21%",
-    "date": "2026-11-25",
+    "date": "2026-12-03",
     "source": "FRED"
   },
   "fed_funds": {
@@ -15,20 +15,20 @@
     "source": "FRED"
   },
   "unemployment": {
-    "value": "4.1%",
-    "date": "2026-10-01",
+    "value": "4.0%",
+    "date": "2026-11-01",
     "source": "FRED/BLS"
   },
   "bitcoin": {
-    "value": "$56,532",
+    "value": "$51,641",
     "source": "CoinGecko"
   },
   "ethereum": {
-    "value": "$1,580",
+    "value": "$1,577",
     "source": "CoinGecko"
   },
   "_meta": {
-    "cached_at": "2026-12-03T06:12:59.404905Z",
+    "cached_at": "2026-12-04T14:19:11.678428Z",
     "ttl_seconds": 3600
   }
 }
