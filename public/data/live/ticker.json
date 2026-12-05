@@ -1,7 +1,7 @@
 {
   "treasury_10y": {
-    "value": "5.07%",
-    "date": "2026-12-02",
+    "value": "5.08%",
+    "date": "2026-12-03",
     "source": "FRED"
   },
   "mortgage_30y": {
@@ -20,15 +20,15 @@
     "source": "FRED/BLS"
   },
   "bitcoin": {
-    "value": "$51,641",
+    "value": "$42,663",
     "source": "CoinGecko"
   },
   "ethereum": {
-    "value": "$1,577",
+    "value": "$1,303",
     "source": "CoinGecko"
   },
   "_meta": {
-    "cached_at": "2026-12-04T14:19:11.678428Z",
+    "cached_at": "2026-12-05T15:12:31.052776Z",
     "ttl_seconds": 3600
   }
 }

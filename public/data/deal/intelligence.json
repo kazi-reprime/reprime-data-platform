@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "cached_at": "2026-12-04T14:19:11.678428Z",
+    "cached_at": "2026-12-05T15:12:31.052776Z",
     "ttl_seconds": 3600
   },
   "fema_disasters": {
@@ -391,7 +391,7 @@
     "source": "FDIC"
   },
   "earthquakes": {
-    "count": 12,
+    "count": 11,
     "source": "USGS"
   },
   "bls_cpi": {
