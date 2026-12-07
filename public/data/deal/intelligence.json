@@ -1,11 +1,42 @@
 {
   "_meta": {
-    "cached_at": "2026-12-06T15:14:11.537430Z",
+    "cached_at": "2026-12-07T18:26:34.854809Z",
     "ttl_seconds": 3600
   },
   "fema_disasters": {
     "count": 0,
     "latest": [
+      {
+        "femaDeclarationString": "DR-4957-FL",
+        "disasterNumber": 4957,
+        "state": "FL",
+        "declarationType": "DR",
+        "declarationDate": "2026-11-26T00:00:00.000Z",
+        "fyDeclared": 2027,
+        "incidentType": "Flood",
+        "declarationTitle": "SEVERE STORMS AND FLOODING",
+        "ihProgramDeclared": true,
+        "iaProgramDeclared": false,
+        "paProgramDeclared": true,
+        "hmProgramDeclared": false,
+        "incidentBeginDate": "2026-11-16T00:00:00.000Z",
+        "incidentEndDate": null,
+        "disasterCloseoutDate": null,
+        "tribalRequest": false,
+        "fipsStateCode": "12",
+        "fipsCountyCode": "009",
+        "placeCode": "99009",
+        "designatedArea": "Brevard (County)",
+        "declarationRequestNumber": "26192",
+        "declarationRequestDate": "2026-11-23T00:00:00.000Z",
+        "lastIAFilingDate": "2027-01-25T00:00:00.000Z",
+        "incidentId": "2026112401",
+        "region": 4,
+        "designatedIncidentTypes": "F,W",
+        "lastRefresh": "2026-12-02T12:24:11.608Z",
+        "hash": "c0e07286567cf8130d585461d1144baf8f0f20a3",
+        "id": "7982448d-cd85-4fba-8ceb-218e886d8669"
+      },
       {
         "femaDeclarationString": "DR-4957-FL",
         "disasterNumber": 4957,
@@ -117,9 +148,9 @@
         "disasterCloseoutDate": null,
         "tribalRequest": false,
         "fipsStateCode": "12",
-        "fipsCountyCode": "117",
-        "placeCode": "99117",
-        "designatedArea": "Seminole (County)",
+        "fipsCountyCode": "095",
+        "placeCode": "99095",
+        "designatedArea": "Orange (County)",
         "declarationRequestNumber": "26192",
         "declarationRequestDate": "2026-11-23T00:00:00.000Z",
         "lastIAFilingDate": "2027-01-25T00:00:00.000Z",
@@ -127,39 +158,8 @@
         "region": 4,
         "designatedIncidentTypes": "F,W",
         "lastRefresh": "2026-12-02T12:24:11.608Z",
-        "hash": "1943da3e9f1272ba0579aff134ff982a4923e0a1",
-        "id": "3e930292-3595-45e7-b33a-cb1c31b8b633"
-      },
-      {
-        "femaDeclarationString": "DR-4957-FL",
-        "disasterNumber": 4957,
-        "state": "FL",
-        "declarationType": "DR",
-        "declarationDate": "2026-11-26T00:00:00.000Z",
-        "fyDeclared": 2027,
-        "incidentType": "Flood",
-        "declarationTitle": "SEVERE STORMS AND FLOODING",
-        "ihProgramDeclared": false,
-        "iaProgramDeclared": false,
-        "paProgramDeclared": true,
-        "hmProgramDeclared": false,
-        "incidentBeginDate": "2026-11-16T00:00:00.000Z",
-        "incidentEndDate": null,
-        "disasterCloseoutDate": null,
-        "tribalRequest": false,
-        "fipsStateCode": "12",
-        "fipsCountyCode": "127",
-        "placeCode": "99127",
-        "designatedArea": "Volusia (County)",
-        "declarationRequestNumber": "26192",
-        "declarationRequestDate": "2026-11-23T00:00:00.000Z",
-        "lastIAFilingDate": "2027-01-25T00:00:00.000Z",
-        "incidentId": "2026112401",
-        "region": 4,
-        "designatedIncidentTypes": "F,W",
-        "lastRefresh": "2026-12-02T12:24:11.608Z",
-        "hash": "20c57151445c17d93031190b1bf46b77fca4352f",
-        "id": "baddc2c9-db72-4d25-8faf-5e21b80e194c"
+        "hash": "dd73c8ab827d07df009a498bf585cfce5b60dedf",
+        "id": "e0930bbc-993e-45fb-a63d-93e6d976ae6b"
       }
     ],
     "source": "FEMA"
@@ -391,7 +391,7 @@
     "source": "FDIC"
   },
   "earthquakes": {
-    "count": 7,
+    "count": 4,
     "source": "USGS"
   },
   "bls_cpi": {
