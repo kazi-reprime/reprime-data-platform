@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "cached_at": "2026-12-08T17:39:27.083332Z",
+    "cached_at": "2026-12-09T19:56:58.543956Z",
     "ttl_seconds": 3600
   },
   "fema_disasters": {
@@ -167,6 +167,16 @@
   "fed_register": {
     "documents": [
       {
+        "title": "Prediction Markets; Public Interest Determinations",
+        "date": "2026-12-09",
+        "type": "Rule"
+      },
+      {
+        "title": "Uniform Financial Institutions Rating System",
+        "date": "2026-12-09",
+        "type": "Notice"
+      },
+      {
         "title": "Regulation Customer Protection & Identification",
         "date": "2026-12-08",
         "type": "Proposed Rule"
@@ -180,16 +190,6 @@
         "title": "Streamlining and Improving Efficiencies in the RCRA Hazardous Waste Permitting Program; Notice of Virtual Public Meetings and Request for Information",
         "date": "2026-11-24",
         "type": "Notice"
-      },
-      {
-        "title": "Copyright Office Fees",
-        "date": "2026-11-18",
-        "type": "Rule"
-      },
-      {
-        "title": "Chartering and Field of Membership for Federal Credit Unions; Associational Common Bonds and Client-Customer Relationships",
-        "date": "2026-11-17",
-        "type": "Rule"
       }
     ],
     "source": "Federal Register"
@@ -391,7 +391,7 @@
     "source": "FDIC"
   },
   "earthquakes": {
-    "count": 5,
+    "count": 3,
     "source": "USGS"
   },
   "bls_cpi": {

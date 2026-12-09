@@ -2,7 +2,7 @@
   "fred": {
     "treasury_10y": {
       "value": "5.01%",
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "FRED"
     },
     "mortgage_30y": {
@@ -18,20 +18,20 @@
   },
   "crypto": {
     "bitcoin": {
-      "price": "$46,859"
+      "price": "$49,923"
     },
     "ethereum": {
-      "price": "$1,424"
+      "price": "$1,494"
     }
   },
   "fx": {},
   "boi": {
-    "rate": 3.269,
-    "change": -0.6080875646093037,
+    "rate": 3.287,
+    "change": 0.5506271030896298,
     "source": "Bank of Israel"
   },
   "_meta": {
-    "cached_at": "2026-12-08T17:39:27.083332Z",
+    "cached_at": "2026-12-09T19:56:58.543956Z",
     "ttl_seconds": 3600
   }
 }
