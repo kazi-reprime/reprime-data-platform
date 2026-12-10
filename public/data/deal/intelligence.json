@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "cached_at": "2026-12-09T19:56:58.543956Z",
+    "cached_at": "2026-12-10T21:56:57.133479Z",
     "ttl_seconds": 3600
   },
   "fema_disasters": {
@@ -167,6 +167,16 @@
   "fed_register": {
     "documents": [
       {
+        "title": "Proposed Establishment of the Carmel Coast Viticultural Area",
+        "date": "2026-12-10",
+        "type": "Proposed Rule"
+      },
+      {
+        "title": "Fiduciary Duties in Selecting Designated Investment Alternatives",
+        "date": "2026-12-10",
+        "type": "Rule"
+      },
+      {
         "title": "Prediction Markets; Public Interest Determinations",
         "date": "2026-12-09",
         "type": "Rule"
@@ -180,16 +190,6 @@
         "title": "Regulation Customer Protection & Identification",
         "date": "2026-12-08",
         "type": "Proposed Rule"
-      },
-      {
-        "title": "Interior Priorities and Allocation System",
-        "date": "2026-12-04",
-        "type": "Rule"
-      },
-      {
-        "title": "Streamlining and Improving Efficiencies in the RCRA Hazardous Waste Permitting Program; Notice of Virtual Public Meetings and Request for Information",
-        "date": "2026-11-24",
-        "type": "Notice"
       }
     ],
     "source": "Federal Register"
@@ -391,12 +391,12 @@
     "source": "FDIC"
   },
   "earthquakes": {
-    "count": 3,
+    "count": 2,
     "source": "USGS"
   },
   "bls_cpi": {
-    "value": "337.476",
-    "period": "October",
+    "value": "337.196",
+    "period": "November",
     "year": "2026",
     "source": "BLS"
   }
