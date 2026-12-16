@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "cached_at": "2026-12-16T01:54:24.447737Z",
+    "cached_at": "2026-12-16T16:41:54.291546Z",
     "ttl_seconds": 3600
   },
   "fema_disasters": {
@@ -167,6 +167,11 @@
   "fed_register": {
     "documents": [
       {
+        "title": "Privacy Act of 1974; System of Records",
+        "date": "2026-12-16",
+        "type": "Notice"
+      },
+      {
         "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
         "date": "2026-12-14",
         "type": "Rule"
@@ -185,11 +190,6 @@
         "title": "Proposed Establishment of the Carmel Coast Viticultural Area",
         "date": "2026-12-10",
         "type": "Proposed Rule"
-      },
-      {
-        "title": "Fiduciary Duties in Selecting Designated Investment Alternatives",
-        "date": "2026-12-10",
-        "type": "Rule"
       }
     ],
     "source": "Federal Register"
