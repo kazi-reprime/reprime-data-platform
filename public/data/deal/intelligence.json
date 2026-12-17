@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "cached_at": "2026-12-16T16:41:54.291546Z",
+    "cached_at": "2026-12-17T12:22:19.132581Z",
     "ttl_seconds": 3600
   },
   "fema_disasters": {
@@ -167,6 +167,11 @@
   "fed_register": {
     "documents": [
       {
+        "title": "Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
+        "date": "2026-12-17",
+        "type": "Proposed Rule"
+      },
+      {
         "title": "Privacy Act of 1974; System of Records",
         "date": "2026-12-16",
         "type": "Notice"
@@ -185,11 +190,6 @@
         "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
         "date": "2026-12-14",
         "type": "Rule"
-      },
-      {
-        "title": "Proposed Establishment of the Carmel Coast Viticultural Area",
-        "date": "2026-12-10",
-        "type": "Proposed Rule"
       }
     ],
     "source": "Federal Register"
