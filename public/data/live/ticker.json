@@ -1,14 +1,14 @@
 {
   "bitcoin": {
-    "value": "$47,214",
+    "value": "$46,508",
     "source": "CoinGecko"
   },
   "ethereum": {
-    "value": "$1,569",
+    "value": "$1,551",
     "source": "CoinGecko"
   },
   "_meta": {
-    "cached_at": "2026-12-19T11:29:40.855709Z",
+    "cached_at": "2026-12-20T11:38:30.755745Z",
     "ttl_seconds": 3600
   }
 }
