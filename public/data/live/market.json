@@ -2,20 +2,20 @@
   "fred": {},
   "crypto": {
     "bitcoin": {
-      "price": "$48,597"
+      "price": "$50,872"
     },
     "ethereum": {
-      "price": "$1,574"
+      "price": "$1,637"
     }
   },
   "fx": {},
   "boi": {
-    "rate": 3.319,
-    "change": -0.06022282445046673,
+    "rate": 3.364,
+    "change": 1.3558300692979812,
     "source": "Bank of Israel"
   },
   "_meta": {
-    "cached_at": "2026-12-30T13:40:28.775355Z",
+    "cached_at": "2026-12-31T13:53:53.743893Z",
     "ttl_seconds": 3600
   }
 }

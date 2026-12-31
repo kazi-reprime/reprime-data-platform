@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "cached_at": "2026-12-30T13:40:28.775355Z",
+    "cached_at": "2026-12-31T13:53:53.743893Z",
     "ttl_seconds": 3600
   },
   "fema_disasters": {
@@ -167,6 +167,11 @@
   "fed_register": {
     "documents": [
       {
+        "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers",
+        "date": "2026-12-30",
+        "type": "Rule"
+      },
+      {
         "title": "Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
         "date": "2026-12-29",
         "type": "Rule"
@@ -185,11 +190,6 @@
         "title": "Endangered and Threatened Species; Issuance of Enhancement of Survival and Incidental Take Permits for Safe Harbor Agreements, Candidate Conservation Agreements, Conservation Plans, and Recovery Activities; January 1, 2025, Through December 31, 2025",
         "date": "2026-12-23",
         "type": "Notice"
-      },
-      {
-        "title": "Association Health Plans Under ERISA",
-        "date": "2026-12-22",
-        "type": "Proposed Rule"
       }
     ],
     "source": "Federal Register"

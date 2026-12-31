@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-30T13:40:28.775355Z",
+  "generated": "2026-12-31T13:53:53.743893Z",
   "ttl_seconds": 3600,
   "files": [
     {
       "file": "live/ticker.json",
-      "cached_at": "2026-12-30T13:40:28.775355Z",
+      "cached_at": "2026-12-31T13:53:53.743893Z",
       "fresh": true
     },
     {
       "file": "live/market.json",
-      "cached_at": "2026-12-30T13:40:28.775355Z",
+      "cached_at": "2026-12-31T13:53:53.743893Z",
       "fresh": true
     },
     {
       "file": "deal/intelligence.json",
-      "cached_at": "2026-12-30T13:40:28.775355Z",
+      "cached_at": "2026-12-31T13:53:53.743893Z",
       "fresh": true
     }
   ]
